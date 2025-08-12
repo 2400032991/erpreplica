@@ -1,11 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Reports</title>
+<link rel="stylesheet" href="reports.css">
 </head>
 <body>
-    
+
+<header>
+  <h1>Student Report</h1>
+</header>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="courses.html">View Courses</a>
+  <a href="results.html">View Results</a>
+  <a href="reports.html" class="active">Reports</a>
+  <a href="profile.html">Profile</a>
+</nav>
+
+<main>
+  <section class="summary">
+    <div class="card pass">
+      <h2>Pass/Fail Status</h2>
+      <p><strong>Pass</strong></p>
+    </div>
+    <div class="card avg">
+      <h2>Average Score</h2>
+      <p>82%</p>
+    </div>
+    <div class="card best">
+      <h2>Best Course</h2>
+      <p>Data Structures</p>
+    </div>
+  </section>
+
+  <section class="chart-section">
+    <h2>Performance Overview</h2>
+    <div class="chart">
+      <div class="bar" style="height:80%"></div>
+      <div class="bar" style="height:60%"></div>
+      <div class="bar" style="height:90%"></div>
+      <div class="bar" style="height:70%"></div>
+      <div class="bar" style="height:50%"></div>
+    </div>
+    <p class="chart-note">* Static chart placeholder — styled with CSS only</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Student Portal</p>
+</footer>
+
 </body>
 </html>

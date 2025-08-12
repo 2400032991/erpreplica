@@ -3,9 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Student Mapped Courses</title>
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="c_m_st.css">
 </head>
 <body>
-    
+
+    <h1>Student Mapped Courses</h1>
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>MappingID</th>
+                <th>Student</th>
+                <th>Course</th>
+                <th>Batch</th>
+                <th>AY</th>
+                <th>Semester</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>John Doe</td>
+                <td>Computer Science 101</td>
+                <td>2023</td>
+                <td>2023-24</td>
+                <td>1</td>
+                <td>Active</td>
+                <td>
+                    <button>View</button>
+                    <button>Edit</button>
+                    <button class="cancel-btn">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Jane Smith</td>
+                <td>Mathematics 101</td>
+                <td>2023</td>
+                <td>2023-24</td>
+                <td>1</td>
+                <td>Inactive</td>
+                <td>
+                    <button>View</button>
+                    <button>Edit</button>
+                    <button class="cancel-btn">Delete</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Form -->
+    <h2>Map Student to Course</h2>
+    <form>
+        <label for="student">Student*</label>
+        <input type="text" id="student" name="student" placeholder="Enter student name" required>
+
+        <label for="course">Course*</label>
+        <input type="text" id="course" name="course" placeholder="Enter course name" required>
+
+        <label for="batch">Batch*</label>
+        <input type="text" id="batch" name="batch" placeholder="Enter batch year" required>
+
+        <label for="ay">Academic Year*</label>
+        <input type="text" id="ay" name="ay" placeholder="Enter academic year" required>
+
+        <label for="semester">Semester*</label>
+        <select id="semester" name="semester" required>
+            <option value="">-- Select Semester --</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+        </select>
+
+        <label for="status">Status</label>
+        <select id="status" name="status">
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+        </select>
+
+        <button type="submit">Save</button>
+        <button type="reset" class="reset-btn">Reset</button>
+        <button type="button" class="cancel-btn">Cancel</button>
+    </form>
+
 </body>
 </html>

@@ -1,0 +1,140 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5faff;
+    color: #003366;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #004080;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.filters select, .filters input {
+    padding: 6px;
+    border: 1px solid #99c2ff;
+    border-radius: 4px;
+}
+
+.filters button {
+    background-color: #004080;
+    color: white;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.filters button:hover {
+    background-color: #0066cc;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #cce0ff;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #004080;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f6ff;
+}
+
+tr:hover {
+    background-color: #dcecff;
+}
+
+/* Form styling */
+form {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #cce0ff;
+    border-radius: 5px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #004080;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #99c2ff;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #004080;
+    box-shadow: 0 0 5px rgba(0,64,128,0.3);
+}
+
+/* Buttons */
+button {
+    background-color: #004080;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+button:hover {
+    background-color: #0066cc;
+}
+
+.reset-btn {
+    background-color: #99c2ff;
+    color: #003366;
+}
+
+.reset-btn:hover {
+    background-color: #80b3ff;
+}
+
+.cancel-btn {
+    background-color: #cccccc;
+    color: #333;
+}
+
+.cancel-btn:hover {
+    background-color: #b3b3b3;
+}

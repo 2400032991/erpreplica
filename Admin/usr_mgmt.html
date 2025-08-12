@@ -1,11 +1,234 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Users Management</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f6ff;
+        margin: 0;
+        padding: 20px;
+        color: #333;
+    }
+
+    h1 {
+        text-align: center;
+        color: #004085;
+        margin-bottom: 20px;
+    }
+
+    /* Filters */
+    .filters {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        background: white;
+        padding: 10px;
+        border-radius: 6px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+        margin-bottom: 20px;
+    }
+    .filters select, .filters input {
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 14px;
+    }
+
+    /* Table */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+        border-radius: 6px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    th {
+        background-color: #007BFF;
+        color: white;
+        padding: 10px;
+        text-align: center;
+    }
+    td {
+        padding: 10px;
+        text-align: center;
+        border-bottom: 1px solid #ddd;
+    }
+    tr:nth-child(even) {
+        background-color: #f9faff;
+    }
+    tr:hover {
+        background-color: #e6f0ff;
+    }
+    .action-btn {
+        padding: 5px 10px;
+        border: none;
+        color: white;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 12px;
+    }
+    .view { background-color: #17a2b8; }
+    .edit { background-color: #ffc107; }
+    .delete { background-color: #dc3545; }
+
+    /* Form */
+    .form-container {
+        background: white;
+        padding: 20px;
+        margin-top: 30px;
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    form {
+        display: grid;
+        gap: 15px;
+    }
+    label {
+        font-weight: bold;
+    }
+    input, select {
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    .form-actions {
+        display: flex;
+        gap: 10px;
+    }
+    .save-btn {
+        background-color: #007BFF;
+        color: white;
+        border: none;
+        padding: 8px 12px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    .reset-btn {
+        background-color: #ffc107;
+        border: none;
+        padding: 8px 12px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    .cancel-btn {
+        background-color: #6c757d;
+        color: white;
+        border: none;
+        padding: 8px 12px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+</style>
 </head>
 <body>
-    
+
+<h1>Users Management</h1>
+
+<!-- Filters -->
+<div class="filters">
+    <select>
+        <option>Role</option>
+        <option>Admin</option>
+        <option>Faculty</option>
+        <option>Student</option>
+    </select>
+    <select>
+        <option>Status</option>
+        <option>Active</option>
+        <option>Inactive</option>
+    </select>
+    <select>
+        <option>Department</option>
+        <option>Computer Science</option>
+        <option>Mathematics</option>
+        <option>Physics</option>
+    </select>
+    <input type="text" placeholder="Search...">
+</div>
+
+<!-- User Table -->
+<table>
+    <thead>
+        <tr>
+            <th>UserID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>U001</td>
+            <td>John Doe</td>
+            <td>john@example.com</td>
+            <td>Admin</td>
+            <td>Active</td>
+            <td>
+                <button class="action-btn view">View</button>
+                <button class="action-btn edit">Edit</button>
+                <button class="action-btn delete">Delete</button>
+            </td>
+        </tr>
+        <tr>
+            <td>U002</td>
+            <td>Jane Smith</td>
+            <td>jane@example.com</td>
+            <td>Faculty</td>
+            <td>Inactive</td>
+            <td>
+                <button class="action-btn view">View</button>
+                <button class="action-btn edit">Edit</button>
+                <button class="action-btn delete">Delete</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- Create/Edit Form -->
+<div class="form-container">
+    <h2>Create / Edit User</h2>
+    <form>
+        <label>Full Name*</label>
+        <input type="text" required>
+
+        <label>Email*</label>
+        <input type="email" required>
+
+        <label>Role*</label>
+        <select required>
+            <option>Admin</option>
+            <option>Faculty</option>
+            <option>Student</option>
+        </select>
+
+        <label>Status*</label>
+        <select required>
+            <option>Active</option>
+            <option>Inactive</option>
+        </select>
+
+        <label>Department</label>
+        <input type="text">
+
+        <label>Mobile</label>
+        <input type="tel">
+
+        <label>Employee/Student ID</label>
+        <input type="text">
+
+        <div class="form-actions">
+            <button type="submit" class="save-btn">Save</button>
+            <button type="reset" class="reset-btn">Reset</button>
+            <button type="button" class="cancel-btn">Cancel</button>
+        </div>
+    </form>
+</div>
+
 </body>
 </html>

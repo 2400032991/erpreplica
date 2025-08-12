@@ -3,9 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Course Management</title>
+    <!-- Linking your CSS file -->
+    <link rel="stylesheet" href="course_management.css">
 </head>
 <body>
-    
-</body>
-</html>
+
+    <h1>Course Management</h1>
+
+    <!-- Filters -->
+    <div class="filters">
+        <select>
+            <option value="">Select Department</option>
+            <option>Computer Science</option>
+            <option>Mathematics</option>
+            <option>Physics</option>
+        </select>
+        <select>
+            <option value="">Select Semester</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+        </select>
+        <input type="text" placeholder="Search Course...">
+        <button>Search</button>
+    </div>
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>CourseID</th>
+                <th>Code</th>
+                <th>Title</th>
+                <th>Credits</th>
+                <th>Department</th>
+                <th>Semester</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>CS101</td>
+                <td>Introduction to Programming</td>
+                <td>4</td>
+                <td>Computer Science</td>
+                <td>1</td>
+                <td>
+                    <button>Edit</button>
+                    <button class="cancel-btn">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>MATH201</td>
+                <td>Calculus II</td>
+                <td>3</td>
+                <td>Mathematics</td>
+                <td>2</td>
+                <td>
+                    <button>Edit</button>
+                    <button class="cancel-btn">Delete</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Form -->
+    <h2>Add / Edit Course</h2>
+    <form>
+        <label>Code*</label>
+        <input type="text" required>
+
+        <label>Title*</label>
+        <input type="text" required>
+
+        <label>Description</label>
+        <textarea rows="4"></textarea>
+
+        <label>Credits*</label>
+        <input type="number" required>
+
+        <label>Department*</label>
+        <select required>
+            <option value="">Select</option>
+            <option>Computer Science</option>
+            <option>Mathematics</option>
+            <option>Physics</option>
+        </select>
+
+        <label>Semester*</label>
+        <select required>
+            <option value="">Select</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+        </select>
+
+        <label>Year*</label*

@@ -3,26 +3,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin dashboard result</title>
-    <h1> Admin result dashboard</h1>
-    <table ><
-        <tr>
-            <td><ul> <li>Add results</li>
-                <li>Update results</li>
-                <li>Delete results</li>
-
-            </ul></td>
-        </tr>
-
-    </table>
-    <table border="1">
-        <tr><td></td>
-
-        </tr>
-
-    </table>
+    <title>Result Management</title>
+    <link rel="stylesheet" href="results.css">
 </head>
 <body>
-    
+
+    <h1>Result Management</h1>
+
+    <!-- CSV Upload Section -->
+    <div class="upload-card">
+        <p><strong>Upload CSV File</strong> (Mock)</p>
+        <input type="file" accept=".csv">
+        <p class="note">Note: In the real app, CSV will be processed and results inserted automatically.</p>
+    </div>
+
+    <!-- Insert Form -->
+    <h2>Insert Result</h2>
+    <form>
+        <label>Course*</label>
+        <select required>
+            <option value="">Select</option>
+            <option>CS101 - Programming</option>
+            <option>MATH201 - Calculus II</option>
+        </select>
+
+        <label>Student*</label>
+        <select required>
+            <option value="">Select</option>
+            <option>John Doe</option>
+            <option>Jane Smith</option>
+        </select>
+
+        <label>Internal (0-30)</label>
+        <input type="number" min="0" max="30" required>
+
+        <label>External (0-70)</label>
+        <input type="number" min="0" max="70" required>
+
+        <label>Total</label>
+        <input type="number" disabled placeholder="Auto Calculated">
+
+        <label>Grade</label>
+        <input type="text">
+
+        <label>Academic Year*</label>
+        <select required>
+            <option value="">Select</option>
+            <option>2024-2025</option>
+            <option>2025-2026</option>
+        </select>
+
+        <label>Semester*</label>
+        <select required>
+            <option value="">Select</option>
+            <option>1</option>
+            <option>2</option>
+        </select>
+
+        <button type="submit">Save</button>
+        <button type="reset" class="reset-btn">Reset</button>
+        <button type="button" class="cancel-btn">Cancel</button>
+    </form>
+
+    <!-- Results Table -->
+    <h2>Results List</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ResultID</th>
+                <th>Student</th>
+                <th>Course</th>
+                <th>Internal</th>
+                <th>External</th>
+                <th>Total</th>
+                <th>Grade</th>
+                <th>AY</th>
+                <th>Semester</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>R001</td>
+                <td>John Doe</td>
+                <td>CS101 - Programming</td>
+                <td>25</td>
+                <td>60</td>
+                <td>85</td>
+                <td>A</td>
+                <td>2024-2025</td>
+                <td>1</td>
+                <td>
+                    <button>Edit</button>
+                    <button class="cancel-btn">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>R002</td>
+                <td>Jane Smith</td>
+                <td>MATH201 - Calculus II</td>
+                <td>22</td>
+                <td>65</td>
+                <td>87</td>
+                <td>A</td>
+                <td>2024-2025</td>
+                <td>2</td>
+                <td>
+                    <button>Edit</button>
+                    <button class="cancel-btn">Delete</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
 </body>
 </html>

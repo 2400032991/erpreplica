@@ -1,80 +1,126 @@
-body{
-     
-    margin;3;
-    padding:30px;
-    background: linear-gradient(to left,#B2B0E8,#B9375D )
+/* General page styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef4f9;
+  text-align: center;
 }
 
-.admin_heading{
-     align-items: center;
-    text-align: center;
-    size: 45px;
-    color:brown
-}
-.admin-img{
-display: block;
-margin-left: auto;
-margin-right: auto;
-width: 150px;
-height: 150px;
-border: 5px solid #386641;
-border-radius: 12px;
-box-shadow: 0px 12px 18px rgb( 0, 0, 0.15);
-
+/* Title */
+.title {
+  font-size: 2.5rem;
+  color: #1a1a1a;
+  margin: 40px 0 20px;
 }
 
-.admin-card{
-   display: flex; 
-   flex-direction: column;
-   align-items: center;
-   gap: 10px;
-   max-width: 300;
-   background-color: aliceblue;
-   border: 8px solid #00809D;
-   border-radius: 16px;
-   box-shadow: 0px 12px 20px rgb( 0,0,0.25);
-   margin-left: auto;
-   margin-right: auto;
-   padding: 40px;
-   transition: transitionform 0.35 ease box-shadow 0.35 ease;
+/* Container for all boxes */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
 }
-.admin-card:hover{
-    border:2px solid #386641;
-    background: radial-gradient(brown,#00809D);
-    transform: scale(1.1);
-    box-shadow: 0px 23px 40px rgb(0, 0, 1.5);
+
+/* Each dashboard item */
+.box {
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 16px;
+  width: 220px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
-.list-style{
-    list-style: none;
-    padding: 0;
-    display: flex;
-    gap:20px;
+
+.box:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
 }
-.list-style li{
-    background-color: bisque;
-    color: #386641;
-    padding: 10px 16px 10px 40px;
-    box-shadow: 0px 12px 30px  rgb(0.1, 0.3, 0.4);
-    border-radius: 12px;
-    transition: transform 0.35s ease,box-shadow 0.35s ease;
+
+/* Image inside box */
+.box img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
 }
-.list-style li::before{
-    content: ' ✓';
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-     left:3px;
-     height: 20px;
-     width: 10px;
-     color: lightpink;
-     background-color: chartreuse;
-     display: flex;
-     align-content: center;
-     justify-content: center;
-     font-size: 15px;
+
+/* Text under image */
+.box p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #333;
+  font-weight: bold;
 }
-.list-style li:hover{
-    border: 2px blue;
-    transform: scale(1.2);
-     box-shadow: 0px 12px 30px  rgb(0.1, 0.3, 0.4);
+
+/* Remove link underline */
+.box a {
+  text-decoration: none;
+  color: inherit;
+}
+/* Admin Profile Page Additions */
+
+/* Title */
+.title {
+  font-size: 2.5rem;
+  margin-top: 40px;
+  color: #1a1a1a;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1.5rem;
+  margin: 20px 0 10px;
+  color: #333;
+}
+
+/* Profile card container */
+.profile-card {
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  width: 350px;
+  margin: 30px auto;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Admin image */
+.faculty-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+/* List styling */
+.list-style {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.list-style li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Admin details table */
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.details-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  font-size: 1rem;
+  color: #333;
 }

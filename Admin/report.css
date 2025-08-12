@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #003366;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #003366;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+select, input, button {
+    padding: 8px;
+    border: 1px solid #003366;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #003366;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0055aa;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.tabs button {
+    padding: 8px 15px;
+    border: 1px solid #003366;
+    background: white;
+    cursor: pointer;
+    color: #003366;
+}
+
+.tabs button.active {
+    background: #003366;
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+table th, table td {
+    border: 1px solid #003366;
+    padding: 10px;
+    text-align: center;
+}
+
+table thead {
+    background-color: #003366;
+    color: white;
+}
+
+.badge {
+    background: #003366;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.9em;
+}
+
+.badge.green {
+    background: green;
+}
+
+.badge.red {
+    background: red;
+}
+
+.subtotal {
+    background-color: #e6f0ff;
+    font-weight: bold;
+}

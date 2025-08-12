@@ -1,11 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>View Results</title>
+<link rel="stylesheet" href="view_results.css">
 </head>
 <body>
-    
+<header>
+  <h1>My Results</h1>
+</header>
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="courses.html">View Courses</a>
+  <a href="results.html">View Results</a>
+  <a href="reports.html">Reports</a>
+  <a href="profile.html">Profile</a>
+</nav>
+<main>
+  <div class="filters">
+    <label>AY:
+      <select><option>2024-25</option></select>
+    </label>
+    <label>Semester:
+      <select><option>1</option></select>
+    </label>
+    <label>Course:
+      <select><option>CS101</option></select>
+    </label>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Course</th>
+        <th>Internal</th>
+        <th>External</th>
+        <th>Total</th>
+        <th>Grade</th>
+        <th>Result Date</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Intro to Programming</td>
+        <td>25</td>
+        <td>65</td>
+        <td>90</td>
+        <td>A</td>
+        <td>01 Aug 2025</td>
+      </tr>
+    </tbody>
+  </table>
+</main>
+<footer>
+  <p>© 2025 Student Portal</p>
+</footer>
 </body>
 </html>

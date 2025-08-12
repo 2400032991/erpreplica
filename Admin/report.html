@@ -3,9 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Reports</title>
+    <link rel="stylesheet" href="./report.css">
 </head>
 <body>
-    
+
+    <h1>Reports</h1>
+
+    <!-- Filters -->
+    <div class="filters">
+        <select>
+            <option value="">Select Department</option>
+            <option>Computer Science</option>
+            <option>Mathematics</option>
+            <option>Physics</option>
+        </select>
+        <select>
+            <option value="">Select Course</option>
+            <option>CS101</option>
+            <option>MATH201</option>
+        </select>
+        <select>
+            <option value="">Select Academic Year</option>
+            <option>2023-24</option>
+            <option>2024-25</option>
+        </select>
+        <select>
+            <option value="">Select Semester</option>
+            <option>1</option>
+            <option>2</option>
+        </select>
+        <select>
+            <option value="">Grade Range</option>
+            <option>A</option>
+            <option>B</option>
+            <option>C</option>
+        </select>
+        <button>Filter</button>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <button class="active">Course-wise</button>
+        <button>Student-wise</button>
+        <button>Faculty-wise</button>
+    </div>
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Course</th>
+                <th>Students</th>
+                <th>Average Grade</th>
+                <th>Pass %</th>
+                <th>Fail %</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CS101</td>
+                <td><span class="badge">50</span></td>
+                <td>A</td>
+                <td><span class="badge green">90%</span></td>
+                <td><span class="badge red">10%</span></td>
+            </tr>
+            <tr>
+                <td>MATH201</td>
+                <td><span class="badge">45</span></td>
+                <td>B+</td>
+                <td><span class="badge green">85%</span></td>
+                <td><span class="badge red">15%</span></td>
+            </tr>
+            <tr class="subtotal">
+                <td>Total</td>
+                <td>95</td>
+                <td>-</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+        </tbody>
+    </table>
+
 </body>
 </html>

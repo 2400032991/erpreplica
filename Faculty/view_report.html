@@ -3,9 +3,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Faculty Reports</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #f3f6fa;
+            padding: 20px;
+            margin: 0;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+        .filters {
+            margin-bottom: 25px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        select {
+            padding: 10px 12px;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            outline: none;
+            background: #fff;
+            transition: border 0.3s ease, box-shadow 0.3s ease;
+        }
+        select:focus {
+            border-color: #4a90e2;
+            box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        th, td {
+            padding: 12px;
+            text-align: center;
+            font-size: 15px;
+        }
+        th {
+            background: #4a90e2;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        tr:nth-child(even) {
+            background: #f8f9fb;
+        }
+        tr:hover {
+            background: #eef4fb;
+            transition: background 0.3s ease;
+        }
+    </style>
 </head>
 <body>
-    
+
+    <h1>Reports (View)</h1>
+
+    <!-- Filters Section -->
+    <div class="filters">
+        <select id="course">
+            <option value="">Select Course</option>
+            <option value="CSE101">CSE101</option>
+            <option value="MTH201">MTH201</option>
+        </select>
+        <select id="ay">
+            <option value="">Select AY</option>
+            <option value="2023-24">2023-24</option>
+            <option value="2024-25">2024-25</option>
+        </select>
+        <select id="semester">
+            <option value="">Select Semester</option>
+            <option value="1">Sem 1</option>
+            <option value="2">Sem 2</option>
+        </select>
+        <select id="grade">
+            <option value="">Select Grade</option>
+            <option value="A">A</option>
+            <option value="B">B</option>
+            <option value="C">C</option>
+            <option value="D">D</option>
+        </select>
+    </div>
+
+    <!-- Distribution Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Grade</th>
+                <th>Count</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>A</td><td>15</td></tr>
+            <tr><td>B</td><td>20</td></tr>
+            <tr><td>C</td><td>10</td></tr>
+            <tr><td>D</td><td>5</td></tr>
+        </tbody>
+    </table>
+
+    <!-- Average & Pass% Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Average</th>
+                <th>Pass %</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>78.5</td><td>92%</td></tr>
+        </tbody>
+    </table>
+
 </body>
 </html>

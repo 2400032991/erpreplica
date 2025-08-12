@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Results</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background-color: #f0f6ff;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1f4e79;
+            margin-bottom: 25px;
+        }
+
+        /* Tabs */
+        .tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .tab {
+            padding: 10px 20px;
+            background-color: #1f4e79;
+            color: white;
+            cursor: pointer;
+            border-radius: 8px 8px 0 0;
+            margin: 0 5px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        .tab:hover {
+            background-color: #0056b3;
+        }
+        .tab.active {
+            background-color: #0056b3;
+        }
+
+        /* Tab Content */
+        .tab-content {
+            display: none;
+            background-color: white;
+            padding: 20px;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .tab-content.active {
+            display: block;
+        }
+
+        /* Form */
+        form {
+            display: grid;
+            gap: 15px;
+            max-width: 500px;
+            margin: auto;
+        }
+        label {
+            font-weight: bold;
+            color: #1f4e79;
+        }
+        input, select, textarea {
+            padding: 8px 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        input:focus, select:focus, textarea:focus {
+            border-color: #1f4e79;
+            outline: none;
+            box-shadow: 0 0 5px rgba(31, 78, 121, 0.5);
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background-color: white;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #1f4e79;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f0f6ff;
+        }
+        tr:hover {
+            background-color: #dbe9ff;
+        }
+
+        /* Button */
+        button {
+            background-color: #1f4e79;
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Faculty Results</h1>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <div class="tab active" onclick="showTab('insert')">Insert Results</div>
+        <div class="tab" onclick="showTab('view')">View Results</div>
+    </div>
+
+    <!-- Insert Results -->
+    <div id="insert" class="tab-content active">
+        <form>
+            <label>Course*</label>
+            <select required>
+                <option value="">Select Course</option>
+                <option>CS101 - Programming</option>
+                <option>MA102 - Mathematics</option>
+            </select>
+
+            <label>Student*</label>
+            <select required>
+                <option value="">Select Student</option>
+                <option>John Doe</option>
+                <option>Jane Smith</option>
+            </select>
+
+            <label>Internal</label>
+            <input type="number" min="0" max="50">
+
+            <label>External</label>
+            <input type="number" min="0" max="50">
+
+            <label>Remarks</label>
+            <textarea rows="3"></textarea>
+
+            <button type="submit">Save Result</button>
+        </form>
+    </div>
+
+    <!-- View Results -->
+    <div id="view" class="tab-content">
+        <table>
+            <thead>
+                <tr>
+                    <th>Result ID</th>
+                    <th>Student</th>
+                    <th>Course</th>
+                    <th>Internal</th>
+                    <th>External</th>
+                    <th>Total</th>
+                    <th>Grade</th>
+                    <th>AY</th>
+                    <th>Semester</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>R001</td>
+                    <td>John Doe</td>
+                    <td>CS101</td>
+                    <td>40</td>
+                    <td>45</td>
+                    <td>85</td>
+                    <td>A</td>
+                    <td>2024-25</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>R002</td>
+                    <td>Jane Smith</td>
+                    <td>MA102</td>
+                    <td>35</td>
+                    <td>40</td>
+                    <td>75</td>
+                    <td>B</td>
+                    <td>2024-25</td>
+                    <td>5</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            event.target.classList.add('active');
+            document.getElementById(tabId).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>

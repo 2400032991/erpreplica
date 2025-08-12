@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results - Insert / View</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #f0f6ff;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            color: #1f4e79;
+            margin-bottom: 20px;
+        }
+
+        /* Tabs */
+        .tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #ccc;
+        }
+        .tab {
+            padding: 12px 20px;
+            cursor: pointer;
+            background: #e6f0ff;
+            color: #1f4e79;
+            border: none;
+            outline: none;
+            transition: background 0.3s ease;
+        }
+        .tab.active {
+            background: #1f4e79;
+            color: white;
+            font-weight: bold;
+        }
+        .tab:hover {
+            background: #cfe2ff;
+        }
+
+        /* Form Styling */
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            max-width: 500px;
+            margin: auto;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            color: #1f4e79;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+            font-size: 14px;
+        }
+        input:focus, select:focus, textarea:focus {
+            border-color: #1f4e79;
+            box-shadow: 0 0 5px rgba(31, 78, 121, 0.5);
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 16px;
+            background: #1f4e79;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            transition: background 0.3s ease;
+        }
+        button:hover {
+            background: #163b5a;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        th, td {
+            padding: 12px;
+            text-align: center;
+            font-size: 14px;
+        }
+        th {
+            background: #1f4e79;
+            color: white;
+            text-transform: uppercase;
+        }
+        tr:nth-child(even) {
+            background: #f2f8ff;
+        }
+        tr:hover {
+            background: #e6f0ff;
+            transition: background 0.3s ease;
+        }
+
+        /* Hide/Show sections */
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Results</h1>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <button class="tab active" onclick="showTab('insert')">Insert Results</button>
+        <button class="tab" onclick="showTab('view')">View Results</button>
+    </div>
+
+    <!-- Insert Results Form -->
+    <div id="insert" class="tab-content active">
+        <form>
+            <label>Course*</label>
+            <select required>
+                <option value="">Select Course</option>
+                <option value="CSE101">CSE101</option>
+                <option value="MTH201">MTH201</option>
+            </select>
+
+            <label>Student*</label>
+            <select required>
+                <option value="">Select Student</option>
+                <option value="S001">John Doe</option>
+                <option value="S002">Jane Smith</option>
+            </select>
+
+            <label>Internal</label>
+            <input type="number" min="0" max="40">
+
+            <label>External</label>
+            <input type="number" min="0" max="60">
+
+            <label>Remarks</label>
+            <textarea rows="3"></textarea>
+
+            <button type="submit">Save Result</button>
+        </form>
+    </div>
+
+    <!-- View Results Table -->
+    <div id="view" class="tab-content">
+        <table>
+            <thead>
+                <tr>
+                    <th>Result ID</th>
+                    <th>Student</th>
+                    <th>Course</th>
+                    <th>Internal</th>
+                    <th>External</th>
+                    <th>Total</th>
+                    <th>Grade</th>
+                    <th>AY</th>
+                    <th>Semester</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>R001</td>
+                    <td>John Doe</td>
+                    <td>CSE101</td>
+                    <td>35</td>
+                    <td>50</td>
+                    <td>85</td>
+                    <td>A</td>
+                    <td>2023-24</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>R002</td>
+                    <td>Jane Smith</td>
+                    <td>MTH201</td>
+                    <td>28</td>
+                    <td>55</td>
+                    <td>83</td>
+                    <td>B</td>
+                    <td>2023-24</td>
+                    <td>2</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        function showTab(tab) {
+            document.querySelectorAll('.tab').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+
+            document.querySelector(`.tab[onclick="showTab('${tab}')"]`).classList.add('active');
+            document.getElementById(tab).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
