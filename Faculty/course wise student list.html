@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student List</title>
+  <link rel="stylesheet" href="course wise student.css">
+</head>
+<body>
+
+  <header>
+    <h1>Student List</h1>
+  </header>
+
+  <main>
+    <!-- Filters -->
+    <section class="filters">
+      <div class="filter-group">
+        <label for="course">Course:</label>
+        <select id="course">
+          <option value="">All</option>
+          <option value="B.Tech">B.Tech</option>
+          <option value="B.Sc">B.Sc</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="section">Section:</label>
+        <select id="section">
+          <option value="">All</option>
+          <option value="A">A</option>
+          <option value="B">B</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="ay">Academic Year:</label>
+        <select id="ay">
+          <option value="">All</option>
+          <option value="2024-25">2024-25</option>
+          <option value="2025-26">2025-26</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="semester">Semester:</label>
+        <select id="semester">
+          <option value="">All</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Table -->
+    <section class="table-section">
+      <table>
+        <thead>
+          <tr>
+            <th>Student ID</th>
+            <th>Name</th>
+            <th>Roll No</th>
+            <th>Email</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>STU001</td>
+            <td>yaswanth</td>
+            <td>22CS001</td>
+            <td>john@example.com</td>
+            <td><span class="status active">Active</span></td>
+          </tr>
+          <tr>
+            <td>STU002</td>
+            <td>Jane Smith</td>
+            <td>22CS002</td>
+            <td>raja</td>
+            <td><span class="status inactive">Inactive</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+</body>
+</html>

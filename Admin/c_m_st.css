@@ -1,4 +1,4 @@
-/* General Page Styling */
+
 body {
     font-family: Arial, sans-serif;
     background-color: #ffffff;
@@ -6,14 +6,14 @@ body {
     color: #003366;
 }
 
-/* Headings */
+
 h1, h2 {
     color: #003366;
     text-align: center;
     margin-bottom: 15px;
 }
 
-/* Table Styling */
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -40,7 +40,7 @@ tbody tr:hover {
     background-color: #d9eaff;
 }
 
-/* Form Styling */
+
 form {
     background-color: #f8fbff;
     padding: 20px;
@@ -67,7 +67,7 @@ input, select {
     font-size: 14px;
 }
 
-/* Buttons */
+
 button {
     background-color: #003366;
     color: white;

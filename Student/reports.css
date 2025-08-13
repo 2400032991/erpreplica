@@ -1,4 +1,4 @@
-/* ===== Base Styles ===== */
+
 * {
   margin: 0;
   padding: 0;
@@ -7,19 +7,19 @@
 
 body {
   font-family: "Segoe UI", sans-serif;
-  background-color: #f5faff; /* light blue-white */
+  background-color: #f5faff; 
   color: #222;
 }
 
 header {
-  background-color: #0d47a1; /* deep blue */
+  background-color: #0d47a1; 
   color: white;
   padding: 1rem;
   text-align: center;
 }
 
 nav {
-  background-color: #1565c0; /* medium blue */
+  background-color: #1565c0; 
   display: flex;
   justify-content: center;
   gap: 1rem;
@@ -52,7 +52,7 @@ footer {
   margin-top: 2rem;
 }
 
-/* ===== Summary Cards ===== */
+
 .summary {
   display: flex;
   gap: 1rem;
@@ -73,18 +73,18 @@ footer {
 }
 
 .card.pass {
-  border-top: 4px solid #2196f3; /* blue */
+  border-top: 4px solid #2196f3; 
 }
 
 .card.avg {
-  border-top: 4px solid #03a9f4; /* light blue */
+  border-top: 4px solid #03a9f4; 
 }
 
 .card.best {
-  border-top: 4px solid #0288d1; /* darker blue */
+  border-top: 4px solid #0288d1; 
 }
 
-/* ===== Chart Styles ===== */
+
 .chart-section {
   background-color: white;
   padding: 1rem;

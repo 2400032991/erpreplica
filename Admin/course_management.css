@@ -1,4 +1,4 @@
-/* General page styling */
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f5faff;
@@ -12,7 +12,7 @@ h1, h2 {
     color: #004080;
 }
 
-/* Filters */
+
 .filters {
     display: flex;
     gap: 10px;
@@ -40,7 +40,7 @@ h1, h2 {
     background-color: #0066cc;
 }
 
-/* Table styling */
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -68,7 +68,7 @@ tr:hover {
     background-color: #dcecff;
 }
 
-/* Form styling */
+
 form {
     background-color: white;
     padding: 20px;
@@ -105,7 +105,7 @@ input:focus, select:focus, textarea:focus {
     box-shadow: 0 0 5px rgba(0,64,128,0.3);
 }
 
-/* Buttons */
+
 button {
     background-color: #004080;
     color: white;

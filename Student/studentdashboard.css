@@ -1,4 +1,4 @@
-/* General page styles */
+
 body {
   margin: 0;
   padding: 0;
@@ -7,14 +7,14 @@ body {
   text-align: center;
 }
 
-/* Title */
+
 .title {
   font-size: 2.5rem;
   color: #1a1a1a;
   margin: 40px 0 20px;
 }
 
-/* Container for all boxes */
+
 .container {
   display: flex;
   flex-wrap: wrap;
@@ -23,7 +23,7 @@ body {
   padding: 20px;
 }
 
-/* Each dashboard item */
+
 .box {
   background-color: #ffffff;
   border: 1px solid #ccc;
@@ -39,7 +39,7 @@ body {
   transform: translateY(-5px);
 }
 
-/* Image inside box */
+
 .box img {
   width: 100%;
   height: 150px;
@@ -47,7 +47,7 @@ body {
   border-radius: 8px;
 }
 
-/* Text under image */
+
 .box p {
   margin-top: 10px;
   font-size: 1.1rem;
@@ -55,28 +55,28 @@ body {
   font-weight: bold;
 }
 
-/* Remove link underline */
+
 .box a {
   text-decoration: none;
   color: inherit;
 }
-/* Admin Profile Page Additions */
 
-/* Title */
+
+
 .title {
   font-size: 2.5rem;
   margin-top: 40px;
   color: #1a1a1a;
 }
 
-/* Subtitle */
+
 .subtitle {
   font-size: 1.5rem;
   margin: 20px 0 10px;
   color: #333;
 }
 
-/* Profile card container */
+
 .profile-card {
   background-color: #ffffff;
   border: 1px solid #ccc;
@@ -87,7 +87,7 @@ body {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-/* Admin image */
+
 .faculty-img {
   width: 150px;
   height: 150px;
@@ -96,7 +96,7 @@ body {
   margin-bottom: 20px;
 }
 
-/* List styling */
+
 .list-style {
   list-style: none;
   padding: 0;
@@ -110,7 +110,7 @@ body {
   font-weight: 500;
 }
 
-/* Admin details table */
+
 .details-table {
   width: 100%;
   border-collapse: collapse;
